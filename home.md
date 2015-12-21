@@ -3,7 +3,7 @@ Projektarchiv Service Aufbau
 
 
 
-Aufbau und Bereitstellung eines Services für die MPG zum Speichern und Archivieren aller relevanten Daten eines Forschungsprojektes.
+Aufbau und Bereitstellung eines Services für die Wissenschaftler der Max Planck Gesellschaft zum Speichern und Archivieren aller relevanten Daten eines Forschungsprojektes.
 --------------------------------------------------------------------------------------------------------------------
 
 
