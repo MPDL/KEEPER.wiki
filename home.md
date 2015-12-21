@@ -16,6 +16,7 @@ Nutzer:
 - Projektassistenten
 
 Was wird abgelegt:
+--------------------
 
 - Dokumente (Text)
 
@@ -31,6 +32,7 @@ Was wird abgelegt:
 
 
 Offene Fragen:
+---------------
 
 - Sollen Daten geteilt werden?
 
@@ -42,12 +44,15 @@ Offene Fragen:
 
 
 Nicht Ziele:
+----------------
 
 - Daten veröffentlichen
 
 - Daten bearbeiten 
 
+
 Meilensteine:
+---------------
 
 1: Service Definition
 
@@ -60,15 +65,17 @@ Meilensteine:
 
 
 Grober Zeitplan:
+-------------------
+
 
 Stakeholder:
+-------------
 
 - Forschungskoordinatoren 
 
-- Wissenschaftler
-
 
 Praxisbeispiel und Use Case:
+---------------------------------
 
 - Deal Projekt der Big Data Research Group
 
