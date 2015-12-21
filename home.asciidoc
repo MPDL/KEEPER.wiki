@@ -40,6 +40,10 @@ Offene Fragen:
 
 Nicht Ziele:
 
+- Daten veröffentlichen
+
+- Daten bearbeiten 
+
 Meilensteine:
 
 1: Service Definition
