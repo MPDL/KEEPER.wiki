@@ -12,4 +12,4 @@ Aufbau und Bereitstellung eines Services für die MPG zum Speichern und Archivie
 
 [Software Spezifikation](Software-Spezifikation)
 
-[Meilensteine und Zeitplan](Meilensteine und Zeitplan)
+[Meilensteine und Zeitplan](Meilensteine-und-Zeitplan)
