@@ -6,7 +6,9 @@ Aufbau und Bereitstellung eines Services für die MPG zum Speichern und Archivie
 
 Nutzer:
 - Wissenschaftler (naturwissenschaftlich)
+
 - Wissenschaftler (geisteswissenschaftlich)
+
 - Projektassistenten
 
 Was wird abgelegt:
