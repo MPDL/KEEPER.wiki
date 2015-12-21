@@ -1,7 +1,7 @@
-Projektarchiv Service Aufbau 
--
+#Projektarchiv Service Aufbau 
 
-Ziel:
+
+##Ziel:
 Aufbau und Bereitstellung eines Services für die MPG zum Speichern und Archivieren aller relevanten Daten eines Forschungsprojektes
 
 Nutzer:
