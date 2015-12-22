@@ -26,6 +26,7 @@ Wie kommen Daten ins Projekt Archiv:
 - Daten aus anderen Systemen mit der gleichen Technologie können importiert werden (git o. owncloud)
 - Daten aus anderen System mit anderen Technologien können importiert werden ?
 - Bereits archivierte Daten können integriert werden (MPDL Service?)
+- Daten aus workspaz
 
 Wer arbeitet mit dem Projekt Archiv:
 -------------------------------------
