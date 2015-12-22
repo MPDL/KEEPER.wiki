@@ -36,6 +36,8 @@ Offene Fragen:
 
 - Einbindung der lokalen IT?
 
+- Projekt Landingpage [Phase 2]
+
 
 Nicht Ziele:
 ----------------
