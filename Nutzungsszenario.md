@@ -26,3 +26,12 @@ Wie kommen Daten ins Projekt Archiv:
 - Daten aus anderen Systemen mit der gleichen Technologie können importiert werden (git o. owncloud)
 - Daten aus anderen System mit anderen Technologien können importiert werden ?
 - Bereits archivierte Daten können integriert werden (MPDL Service?)
+
+Wer arbeitet mit dem Projekt Archiv:
+-------------------------------------
+
+Sehr heterogenes Umfeld in der MPG, über 80 Institute aus den unterschiedlichsten Fachrichtungen.
+
+- Linux und Windows Systeme (OS?)
+- technisch affine Nutzer mit beispielsweise tiefer Kenntnis von git
+- technische Laien
