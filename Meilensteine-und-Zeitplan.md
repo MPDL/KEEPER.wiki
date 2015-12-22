@@ -1,13 +1,15 @@
 Meilensteine:
 ---------------
 
-1: Service Definition + Name
+1: Projekt Infrastruktur definieren und Aufbauen
 
-2: Festlegung der Service Technik
+2: Service Definition + Name
 
-3: Technische Infrastruktur wird aufgebaut/ Layout wird erstellt
+3: Festlegung der Service Technik
 
-4: Verbreitungswege des neuen Services definieren
+4: Technische Infrastruktur wird aufgebaut/ Layout wird erstellt
+
+5: Verbreitungswege des neuen Services definieren
 
 
 
