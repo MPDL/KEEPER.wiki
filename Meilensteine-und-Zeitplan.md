@@ -13,3 +13,4 @@ Meilensteine:
 
 Grober Zeitplan:
 -------------------
+**Februar 2016**: Workshop der Forschungskoordinatoren in der MPDL. Präsentation der Service Beschreibung und der dahinter liegenden Technologie. Wünschenswert: Mock up 
