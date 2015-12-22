@@ -53,4 +53,4 @@ Stakeholder:
 Praxisbeispiel und Use Case:
 ---------------------------------
 
-- Deal Projekt der Big Data Research Group
+- Deal Projekt der Big Data Analytics Group
