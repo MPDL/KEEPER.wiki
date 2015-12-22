@@ -6,7 +6,8 @@ Projektarchiv Service Aufbau
 Aufbau und Bereitstellung eines Services für die Wissenschaftler der Max Planck Gesellschaft zum Speichern und Archivieren aller relevanten Daten eines Forschungsprojektes.
 --------------------------------------------------------------------------------------------------------------------
 
-
+Informationen:
+----------------
 
 [Service Spezifikation](Service-Spezifikation)
 
@@ -15,3 +16,12 @@ Aufbau und Bereitstellung eines Services für die Wissenschaftler der Max Planck
 [Meilensteine und Zeitplan](Meilensteine-und-Zeitplan)
 
 [Marketing](Marketing)
+
+
+Brainstorming:
+-------------------
+
+[Namensgebung](Namensgebung)
+
+
+
