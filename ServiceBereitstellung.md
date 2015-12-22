@@ -4,4 +4,6 @@ Diese Seite beschreibt welchen Service die MPDL über die rein technische Bereit
 2. Hoher Aufwand ein solches System zu betreiben
 3. MPDL Branding als Zeichen von Datensicherheit (Server stehen in Deutschland, Backup Strategien)
 4. Sicherstellung das die Daten nach MPG Richtlinien gespeichert werden
-
+5. Personalisierte Projekt Seiten, Landing Page (?)
+6. MPDL übernimmt die Dateneinpflege evtl. direkt vor Ort (?)
+7. Usability der Technologie wird derart Erweitert das Sie auch von nicht-technischen Personal einfach zu bedienen ist.
