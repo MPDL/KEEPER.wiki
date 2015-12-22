@@ -14,7 +14,7 @@ Nun ist es möglich alle Daten auf dem lokalen Rechner des Wissenschaftler entwe
 Alle Daten sind vorerst nur im lokalen Projekt Archiv abgelegt. Der Wissenschaftler entscheidet sich nach Prüfung die Daten an den Projekt Archiv Server zu senden, er kann auf Projekt, Ordner und File Ebene auswählen die Daten zu 'pushen'.
 
 
-Der Wissenschaftler gewährt anderen Projekt Mitarbeitern Zugriff auf sein Projekt im Projekt Archiv, er kann auswählen ob nur lesend oder lesend und schreibend. 
+Der Wissenschaftler gewährt anderen Projekt Mitarbeitern Zugriff auf sein Projekt im Projekt Archiv (ganzes Projekt, einzelne Folder?), er kann auswählen ob nur lesend oder lesend und schreibend. 
 
 Andere Projektmitarbeiter können das Projekt auf Ihren lokalen Rechner laden und gegebenenfalls ergänzen. Mit einem push werden die Daten in das zentrale Archiv geladen.
 
