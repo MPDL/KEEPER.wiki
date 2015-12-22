@@ -34,6 +34,8 @@ Offene Fragen:
 
 - Was unterscheidet uns von anderen Lösungen (GWDG, RZG, eigene Installation)
 
+- Einbindung der lokalen IT?
+
 
 Nicht Ziele:
 ----------------
