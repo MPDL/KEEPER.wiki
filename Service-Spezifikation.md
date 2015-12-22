@@ -38,6 +38,11 @@ Offene Fragen:
 
 - Projekt Landingpage [Phase 2]
 
+- Welche Synergien der MPDL Service Landschaft können wir nutzen? [Phase 2]
+-- Welche Daten liegen in Gluons?
+-- Welche Daten wurden auf Edmond veröffentlicht?
+-- Was ist in eine Publikation in PuRe eingegangen?
+
 
 Nicht Ziele:
 ----------------
