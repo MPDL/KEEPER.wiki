@@ -27,6 +27,7 @@ Brainstorming:
 -------------------
 
 [Namensgebung](Namensgebung)
+
 [Abgrenzung zu Konkurrenzsystemen ] (Abgrenzung-zu-Konkurrenzsystemen )
 
 
