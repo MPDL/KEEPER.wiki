@@ -43,6 +43,8 @@ Offene Fragen:
 -- Welche Daten wurden auf Edmond veröffentlicht?
 -- Was ist in eine Publikation in PuRe eingegangen?
 
+- Ein Projekt Archiv pro Institut oder ein globales MPG Archiv?
+
 
 Nicht Ziele:
 ----------------
