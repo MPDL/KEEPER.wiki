@@ -35,7 +35,7 @@ Nicht Ziele:
 
 **service Nichtziele:**
 
-- Betreiben des Services über die initial Phase hinaus
+- Betreiben des Services über die Initialphase hinaus
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
 
