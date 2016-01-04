@@ -22,7 +22,16 @@ Was wird abgelegt:
 
 - Rohdaten
 
+Stakeholder:
+-------------
 
+- Forschungskoordinatoren 
+
+
+Praxisbeispiel und Use Case:
+---------------------------------
+
+- Deal Projekt der Big Data Analytics Group
 
 Nicht Ziele:
 ----------------
@@ -39,13 +48,4 @@ Nicht Ziele:
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
 
-Stakeholder:
--------------
 
-- Forschungskoordinatoren 
-
-
-Praxisbeispiel und Use Case:
----------------------------------
-
-- Deal Projekt der Big Data Analytics Group
