@@ -9,7 +9,9 @@ Meilensteine:
 
 4: Technische Infrastruktur wird aufgebaut/ Layout wird erstellt
 
-5: Verbreitungswege des neuen Services definieren
+5: Service Infrastruktur wird aufgebaut (wo ist der Service verankert, wer übernimmt den support, MPDL branding herausarbeiten)
+
+6: Verbreitungswege des neuen Services definieren
 
 
 
