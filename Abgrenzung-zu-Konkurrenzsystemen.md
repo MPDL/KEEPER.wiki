@@ -17,5 +17,5 @@ TODO
 
 Git Service der molekular Genetik:
 ----------------------------------
-Keine Repräsentative Außendarstellung (Landingpage). Rein technische Berietstellung, es verbirgt sich dahinter kein Service (Beratung, Pflege o.Ä.)
+Keine Repräsentative Außendarstellung (Landingpage). Rein technische Bereitstellung, es verbirgt sich dahinter kein Service (Beratung, Pflege o.Ä.)
 
