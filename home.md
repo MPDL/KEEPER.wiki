@@ -11,6 +11,8 @@ Informationen:
 
 [Service Spezifikation](Service-Spezifikation)
 
+>[Offene Fragen](Offene-Fragen)
+
 >[Nutzungsszenario](Nutzungsszenario)
 
 >[ServiceBereitstellung] (ServiceBereitstellung)
