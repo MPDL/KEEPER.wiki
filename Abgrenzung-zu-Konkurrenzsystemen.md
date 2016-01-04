@@ -1,4 +1,3 @@
-
 RZG Sync&Share:
 ---------------
 owncloud. TODO
@@ -18,5 +17,5 @@ TODO
 
 Git Service der molekular Genetik:
 ----------------------------------
-TODO
+Keine Repräsentative Außendarstellung (Landingpage)
 
