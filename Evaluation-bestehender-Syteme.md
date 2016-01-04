@@ -1,20 +1,24 @@
 git:
 ----
+[Performanz] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/Performance.md#plain-git)
 
 gitLab:
 -------
-[Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md)
+[Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md#gitlab)
 
+[Performanz] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/Performance.md#gitlab)
 
 https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/GitLab_vs_GitSwarm.ods
 
 gitLFS:
 -------
-
+[Performanz] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/Performance.md#git-lfs)
 
 gitAnnex:
 ---------
 [Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md)
+
+[Performanz] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/Performance.md#git-annex-standalone)
 
 Perforce:
 --------
@@ -23,4 +27,6 @@ https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7a
 ownCloud:
 ---------
 
-[Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md)
+[Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md#owncloud)
+
+[Performanz] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/Performance.md#owncloud)
