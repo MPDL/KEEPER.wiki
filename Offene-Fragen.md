@@ -1,7 +1,6 @@
 - Sollen Daten geteilt werden?
 
-- Welchen Anspruch haben wir an den Speicher (LZA?)
--- Wer ist unser Service Partner (Server der GWDG?))
+* Welchen Anspruch haben wir an den Speicher (LZA?)           Wer ist unser Service Partner (Server der GWDG?))
 
 - Reine Ablage oder auch Beschreibung der Daten
 
