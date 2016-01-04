@@ -35,3 +35,7 @@ Brainstorming:
 [Abgrenzung zu Konkurrenzsystemen ] (Abgrenzung-zu-Konkurrenzsystemen )
 
 
+Meetings:
+----------
+
+[11. Januar 2016] (11.01.2016)
