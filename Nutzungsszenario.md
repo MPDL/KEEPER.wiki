@@ -1,4 +1,4 @@
-Diese Seite beschreibt einen **exemplarischen Durchlauf** wie das Projekt Archiv Service genutzt werden könnte.
+Diese Seite beschreibt einen **exemplarischen Durchlauf** wie der "Projekt Archiv Service" genutzt werden könnte.
 
 
 Die Daten eines Forschungsprojektes werden während oder gegen Ende des Lebenszyklus eines Projektes in das Projekt Archiv eingegeben.
