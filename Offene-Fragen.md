@@ -12,6 +12,8 @@
 
 - Projekt Landingpage [Phase 2]
 
+- Abgrenzung zu Gluons
+
 - Welche Synergien der MPDL Service Landschaft können wir nutzen? [Phase 2]
 
        Welche Daten liegen in Gluons?
