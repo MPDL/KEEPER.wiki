@@ -27,11 +27,19 @@ Was wird abgelegt:
 Nicht Ziele:
 ----------------
 
+technische Nichtziele:
+----------------------
+----------------------
 - Daten veröffentlichen
 
 - Daten bearbeiten 
 
-
+service Nichtziele:
+---------------------
+---------------------
+- Betreiben des Services über die initial Phase hinaus
+- Aquirieren von Instituten über die Testphase hinaus
+- Marketing und Bekanntmachung des Services in der MPG
 
 Stakeholder:
 -------------
