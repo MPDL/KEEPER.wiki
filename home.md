@@ -38,4 +38,4 @@ Brainstorming:
 Meetings:
 ----------
 
-[11. Januar 2016] (11.01.2016)
+[11. Januar 2016] (11-01-2016)
