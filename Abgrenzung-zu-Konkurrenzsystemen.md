@@ -21,4 +21,4 @@ Keine Repräsentative Außendarstellung (Landingpage). Rein technische Bereitste
 
 [confluence] (https://unternehmenswiki.net/confluence/?gclid=CLaY1oGyksoCFUZAGwodbK4I7Q):
 -------------
-
+Wiki Software, hauptsächlich zur kommunikation und dokumenation eingesetzt. Bezahlsoftware.
