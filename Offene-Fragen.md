@@ -1,4 +1,4 @@
-- Sollen Daten geteilt werden?
+
 
 - Welchen Anspruch haben wir an den Speicher (LZA?)           
         Wer ist unser Service Partner (Server der GWDG?))
@@ -9,8 +9,6 @@
 - Was unterscheidet uns von anderen Lösungen (GWDG, RZG, eigene Installation)
 
 - Einbindung der lokalen IT?
-
-- Projekt Landingpage [Phase 2]
 
 - Abgrenzung zu Gluons
 
