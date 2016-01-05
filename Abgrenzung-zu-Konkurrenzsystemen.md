@@ -19,3 +19,6 @@ Git Service der molekular Genetik:
 ----------------------------------
 Keine Repräsentative Außendarstellung (Landingpage). Rein technische Bereitstellung, es verbirgt sich dahinter kein Service (Beratung, Pflege o.Ä.)
 
+[confluence] (https://unternehmenswiki.net/confluence/?gclid=CLaY1oGyksoCFUZAGwodbK4I7Q):
+-------------
+
