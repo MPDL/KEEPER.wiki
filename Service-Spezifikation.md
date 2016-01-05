@@ -37,6 +37,7 @@ Ziele:
 **service Ziele**
 - Trusted Data
 - Praktische Hilfe bei der Einpflege von Daten
+- Migration (händisch) aus evtl. bestehenden Archiven
 
 Nicht Ziele:
 ----------------
