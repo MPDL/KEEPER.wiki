@@ -39,6 +39,7 @@ Ziele:
 - Trusted Data
 - Praktische Hilfe bei der Einpflege von Daten
 - Migration (händisch) aus evtl. bestehenden Archiven
+- Erarbeiten von best-practice und how tos zur Archivierung von Projekt Daten
 
 Nicht Ziele:
 ----------------
