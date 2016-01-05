@@ -47,6 +47,8 @@ Nicht Ziele:
 
 - Daten bearbeiten 
 
+- Daten visualisieren (spezielle Viewer einbauen u.ä.)
+
 **service Nichtziele:**
 
 - Betreiben des Services über die Initialphase hinaus
