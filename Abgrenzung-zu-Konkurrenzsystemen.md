@@ -13,7 +13,7 @@ Siehe Limitierungen von ownCloud. Filetransfer über http und damit max file siz
 
 Institutsinternes Git:
 ---------------------
-TODO
+Maintainance und Support Auffwand im Institut. Reines git wenig nutzerfreundlich, für technik-ferne Nutzer kaum anwendbar. Meist keine LZA Strategie am Institut.
 
 Git Service der molekular Genetik:
 ----------------------------------
