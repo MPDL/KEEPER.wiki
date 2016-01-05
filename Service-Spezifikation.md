@@ -22,16 +22,21 @@ Was wird abgelegt:
 
 - Rohdaten
 
-Stakeholder:
--------------
 
-- Forschungskoordinatoren 
+Ziele:
+--------
 
+**technische Ziele**
+- Daten speichern
+- Daten archivieren
+- Zugang zu Daten verschaffen
+- Versionierung
+- Projektübersichtsseiten (Landingpages)
+- Lokaler Client & Webanwendung
 
-Praxisbeispiel und Use Case:
----------------------------------
-
-- Deal Projekt der Big Data Analytics Group
+**service Ziele**
+- Trusted Data
+- Praktische Hilfe bei der Einpflege von Daten
 
 Nicht Ziele:
 ----------------
@@ -48,4 +53,13 @@ Nicht Ziele:
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
 
+Stakeholder:
+-------------
 
+- Forschungskoordinatoren 
+
+
+Praxisbeispiel und Use Case:
+---------------------------------
+
+- Deal Projekt der Big Data Analytics Group
