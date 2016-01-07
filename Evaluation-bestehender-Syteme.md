@@ -40,5 +40,5 @@ ownCloud:
 
 Architektur:
 
-<img src="https://10.20.5.7/vlad/project-archive-documentation/uploads/8a242a2a72bc2ba9aee525bf6587276b/owncloud.jpg" alt="Smiley face" height="400" width="400"> 
+<img src="https://10.20.5.7/vlad/project-archive-documentation/uploads/8a242a2a72bc2ba9aee525bf6587276b/owncloud.jpg" alt="Smiley face" height="400" width="500"> 
 
