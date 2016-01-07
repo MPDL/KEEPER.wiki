@@ -1,4 +1,3 @@
-
 - Welchen Anspruch haben wir an den Speicher            
         Wer ist unser Service Partner (Server der GWDG?))
 
