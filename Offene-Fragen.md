@@ -1,8 +1,8 @@
 
-
-- Welchen Anspruch haben wir an den Speicher (LZA?)           
+- Welchen Anspruch haben wir an den Speicher            
         Wer ist unser Service Partner (Server der GWDG?))
 
+- Was verstehen wir unter Archvieren? (LZA, 10Jahre, anderes?)
 
 - Reine Ablage oder auch Beschreibung der Daten
 
