@@ -12,7 +12,7 @@ gitLab:
 
 Architektur:
 
-![IMAG0543](/uploads/b53ffc817073f1b5f5d6f882e9016f94/IMAG0543.jpg)
+<img src="https://10.20.5.7/vlad/project-archive-documentation/uploads/b53ffc817073f1b5f5d6f882e9016f94/IMAG0543.jpg" alt="Smiley face" height="500" width="400"> 
 
 
 gitLFS:
