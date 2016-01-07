@@ -22,6 +22,8 @@ Informationen:
 
 >[Evaluation bestehender Systeme] (Evaluation-bestehender-Syteme)
 
+>[Software Architektur](Software-Architektur)
+
 [Meilensteine und Zeitplan](Meilensteine-und-Zeitplan)
 
 [Marketing](Marketing)
