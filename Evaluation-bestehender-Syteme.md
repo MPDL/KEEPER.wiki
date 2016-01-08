@@ -21,6 +21,10 @@ gitLFS:
 
 [Lifecycle] (https://10.20.5.7/vlad/project-archive-documentation/blob/master/LFS-lifecycle.md)
 
+Architektur:
+
+[pdf](../master/git-lfs-workflow.pdf)
+
 gitAnnex:
 ---------
 [Installation] (https://10.20.5.7/vlad/project-archive-documentation/blob/1db26252e0d4ba3b95fb7aa9572ed10bdb17ddf2/installation-notes.md#git-annex-standalone)
