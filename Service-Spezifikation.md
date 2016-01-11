@@ -61,6 +61,8 @@ Nicht Ziele:
 
 - Kommunikationsplattform
 
+- Daten Validierung
+
 **service Nichtziele:**
 
 - Betreiben des Services über die Initialphase hinaus
