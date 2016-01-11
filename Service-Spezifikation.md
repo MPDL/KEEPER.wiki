@@ -54,7 +54,7 @@ Nicht Ziele:
 
 - Daten veröffentlichen
 
-- Daten bearbeiten 
+- Daten bearbeiten (spezielle Editoren)
 
 - Daten visualisieren (spezielle Viewer einbauen u.ä.)
 
