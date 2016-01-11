@@ -40,6 +40,7 @@ Ziele:
 - Projektübersichtsseiten (Landingpages)
 - Lokaler Client & Webanwendung
 - Gute Skalierbarkeit
+- Jede Datenstruktur soll abgelegt werden können
 
 **service Ziele**
 - Trusted Data
