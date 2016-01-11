@@ -1,4 +1,5 @@
-![siegel2](https://10.20.5.7/projectarchive/project-archive-documentation/uploads/fd3c1ddae6064769b0d50fe2a6692cb4/siegel2.jpg)
+<img src="https://10.20.5.7/projectarchive/project-archive-documentation/uploads/fd3c1ddae6064769b0d50fe2a6692cb4/siegel2.jpg" alt="Smiley face" height="170" width="200"> 
+
 
 
 
