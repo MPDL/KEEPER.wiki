@@ -69,6 +69,8 @@ Nicht Ziele:
 
 - Daten Validierung/ Qualitätssicherung
 
+- Daten durchsuchbar machen
+
 
 **Projekt Nichtziele:**
 
