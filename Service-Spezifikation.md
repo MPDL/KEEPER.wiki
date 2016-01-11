@@ -51,6 +51,7 @@ Ziele:
 
 ** Projektziele**
 - Aufbau des Projektarchives
+- Pilotsystem zur Verfügung stellen
 - Definition des Services des Projektarchives
 
 Nicht Ziele:
@@ -71,9 +72,10 @@ Nicht Ziele:
 
 **Projekt Nichtziele:**
 
-- Betreiben des Services über die Initialphase hinaus
+- Betreiben des Services über die Initialphase hinaus (Produktives System)
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
+
 
 Stakeholder:
 -------------
