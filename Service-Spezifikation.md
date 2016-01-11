@@ -49,6 +49,10 @@ Ziele:
 - Migration (händisch) aus evtl. bestehenden Archiven
 - Erarbeiten von best-practice und how tos zur Archivierung von Projekt Daten
 
+** Projektziele**
+- Aufbau des Projektarchives
+- Definition des Services des Projektarchives
+
 Nicht Ziele:
 ----------------
 
