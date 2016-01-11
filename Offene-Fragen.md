@@ -27,3 +27,5 @@
 - Wann ist das Projekt 'Aufbau eines Projekt Archiv Services' abgeschlossen (Testsystem steht, Infrastruktur steht, X Institutionen arbeiten mit dem System etc.)?
 
 - URL der Landingpages? unter Projektarchiv oder frei wählbar?
+
+- Gehört die Auswahl des Rechenzentrums/ Server Infrastruktur zum Projekt?
