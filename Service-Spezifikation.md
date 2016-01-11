@@ -41,6 +41,7 @@ Ziele:
 - Lokaler Client & Webanwendung
 - Gute Skalierbarkeit
 - Jede Datenstruktur soll abgelegt werden können
+- Datenintegrität gewährleisten
 
 **service Ziele**
 - Trusted Data
@@ -61,9 +62,10 @@ Nicht Ziele:
 
 - Kommunikationsplattform
 
-- Daten Validierung
+- Daten Validierung/ Qualitätssicherung
 
-**service Nichtziele:**
+
+**Projekt Nichtziele:**
 
 - Betreiben des Services über die Initialphase hinaus
 - Aquirieren von Instituten über die Testphase hinaus
