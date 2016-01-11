@@ -32,7 +32,8 @@ Ziele:
 **technische Ziele**
 - Daten speichern
 - Daten archivieren
-- Zugang zu Daten verschaffen
+- Zugang zu Daten verschaffen (dedizierter Personenkreis)
+- Sichtbarkeit von Daten verwalten (dedizierter Personenkreis)
 - Versionierung
 - Projektübersichtsseiten (Landingpages)
 - Lokaler Client & Webanwendung
