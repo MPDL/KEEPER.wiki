@@ -8,6 +8,7 @@
 - Was unterscheidet uns von anderen Lösungen (GWDG, RZG, eigene Installation)
 
 - Einbindung der lokalen IT?
+         Wie können wir die IT einbinden? - clients installieren, 
 
 - Abgrenzung zu Gluons
 
