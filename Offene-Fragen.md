@@ -19,5 +19,6 @@
        Was ist in eine Publikation in PuRe eingegangen?
 
 - URL der Landingpages? unter Projektarchiv oder frei wählbar?
+        Domainstruktur als Vorschlag vorgeben. z.B. projekte.mpdl.mpg.de | deal.projekte.mpdl.mpg.de | projekte.mpa.mpg.de
 
 - Gehört die Auswahl des Rechenzentrums/ Server Infrastruktur zum Projekt?
