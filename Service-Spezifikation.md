@@ -39,6 +39,7 @@ Ziele:
 - Versionierung
 - Projektübersichtsseiten (Landingpages)
 - Lokaler Client & Webanwendung
+- Gute Skalierbarkeit
 
 **service Ziele**
 - Trusted Data
