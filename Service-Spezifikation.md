@@ -71,6 +71,7 @@ Stakeholder:
 -------------
 
 - Forschungskoordinatoren 
+- Institut?/ Wissenschaftler?
 
 
 Praxisbeispiel und Use Case:
