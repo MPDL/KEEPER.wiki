@@ -34,8 +34,8 @@ Ziele:
 **technische Ziele**
 - Daten speichern
 - Daten archivieren
-- Zugang zu Daten verschaffen (dedizierter Personenkreis, read/readwrite)
-- Sichtbarkeit von Daten verwalten (dedizierter Personenkreis)
+- Zugang zu Daten verschaffen (dedizierter Personenkreis innerhalb und außerhalb der MPG, read/readwrite)
+- Sichtbarkeit von Daten verwalten (dedizierter Personenkreis innerhalb und außerhalb der MPG)
 - Versionierung
 - Projektübersichtsseiten (Landingpages)
 - Lokaler Client & Webanwendung
