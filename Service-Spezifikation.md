@@ -34,7 +34,7 @@ Ziele:
 **technische Ziele**
 - Daten speichern
 - Daten archivieren
-- Zugang zu Daten verschaffen (dedizierter Personenkreis)
+- Zugang zu Daten verschaffen (dedizierter Personenkreis, read/readwrite)
 - Sichtbarkeit von Daten verwalten (dedizierter Personenkreis)
 - Versionierung
 - Projektübersichtsseiten (Landingpages)
@@ -57,6 +57,8 @@ Nicht Ziele:
 - Daten bearbeiten 
 
 - Daten visualisieren (spezielle Viewer einbauen u.ä.)
+
+- Kommunikationsplattform
 
 **service Nichtziele:**
 
