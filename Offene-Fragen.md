@@ -3,8 +3,6 @@
 
 - Was verstehen wir unter Archvieren? (LZA, 10Jahre, anderes?). MPDL Trusted Data Siegel
 
-- Reine Ablage oder auch Beschreibung der Daten
-
 - Was unterscheidet uns von anderen Lösungen (GWDG, RZG, eigene Installation)
 
 - Einbindung der lokalen IT?
