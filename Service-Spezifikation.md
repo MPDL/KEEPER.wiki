@@ -7,6 +7,8 @@ Nutzer:
 
 - Projektassistenten
 
+=> Hoch heterogen
+
 Was wird abgelegt:
 --------------------
 Einzuplanen sind bis zu 10.000 Dateien pro Archiv mit bis zu 10TB.
