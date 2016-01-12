@@ -78,6 +78,14 @@ Nicht Ziele:
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
 
+Risiko Analyse:
+---------------
+- Fehlendes Vertrauen in die MPDL und externe Dienste generell (Daten liegen nicht im Institut) "Der Wissenschaftler vertraut niemandem" (?)
+- Konkurrenz ensteht (gwdg, MPCDF, lokale IT)
+- Nutzerfreundlichkeit gewährleisten bei technisch anspruchsvoller Software 
+- Struktur eines Projektes auch nach Jahren/ von anderen Leuten verstehen (Wie können wir hier unterstützen? Evtl. Projektstruktur-Erklärseite, Festes Format, Regelwerk ...)
+- Nutzeranalyse, Marktanalyse, Bedarfsanalyse fehlen
+
 
 Stakeholder:
 -------------
