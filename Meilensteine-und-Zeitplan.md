@@ -3,7 +3,7 @@ Meilensteine:
 
 1: Projekt Infrastruktur definieren und Aufbauen <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
 
-2: Service Definition + Name
+2: Servicespezifikation + Name
 
 3: Festlegung der Service Technik
 
@@ -17,7 +17,7 @@ Meilensteine:
 
 Grober Zeitplan:
 -------------------
-**Januar  2016**: 
+**Ende KW3  2016**: Servicespezifikation steht. Name des Projektes wurde festgelegt.
 
 **Februar 2016**: Workshop der Forschungskoordinatoren in der MPDL. Präsentation der Service Beschreibung und der dahinter liegenden Technologie. Wünschenswert: Mock up 
 
