@@ -1,7 +1,7 @@
 Meilensteine:
 ---------------
 
-1: Projekt Infrastruktur definieren und Aufbauen
+1: Projekt Infrastruktur definieren und Aufbauen ![check](http://colab.mpdl.mpg.de/mediawiki/File:Checkmark.png)
 
 2: Service Definition + Name
 
