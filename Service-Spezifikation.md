@@ -1,6 +1,5 @@
 Nutzer:
 -------
-
 - Wissenschaftler (naturwissenschaftlich)
 - Wissenschaftler (geisteswissenschaftlich)
 - Projektassistenten
@@ -51,7 +50,6 @@ Nicht Ziele:
 ----------------
 
 **technische Nichtziele:**
-
 - Daten veröffentlichen
 - Daten bearbeiten (spezielle Editoren)
 - Daten visualisieren (spezielle Viewer einbauen u.ä.)
@@ -64,7 +62,6 @@ Nicht Ziele:
 
 
 **Projekt Nichtziele:**
-
 - Betreiben des Services über die Initialphase hinaus (Produktives System)
 - Aquirieren von Instituten über die Testphase hinaus
 - Marketing und Bekanntmachung des Services in der MPG
@@ -80,12 +77,10 @@ Risiko Analyse:
 
 Stakeholder:
 -------------
-
 - Forschungskoordinatoren 
 - Institut?/ Wissenschaftler?
 
 
 Praxisbeispiel und Use Case:
 ---------------------------------
-
 - Deal Projekt der Big Data Analytics Group
