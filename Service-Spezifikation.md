@@ -2,9 +2,7 @@ Nutzer:
 -------
 
 - Wissenschaftler (naturwissenschaftlich)
-
 - Wissenschaftler (geisteswissenschaftlich)
-
 - Projektassistenten
 
 => Hoch heterogen
@@ -14,17 +12,11 @@ Was wird abgelegt:
 Einzuplanen sind bis zu 10.000 Dateien pro Archiv mit bis zu 10TB.
 
 - Dokumente (Text)
-
 - Strukturierte Daten
-
 - Präsentationen
-
 - Code
-
 - Modelle
-
 - Rohdaten
-
 - ...
 
 
@@ -43,16 +35,17 @@ Ziele:
 - Jede Datenstruktur soll abgelegt werden können
 - Datenintegrität gewährleisten
 
-**service Ziele**
+**Service Ziele**
 - Trusted Data
 - Praktische Hilfe bei der Einpflege von Daten
 - Migration (händisch) aus evtl. bestehenden Archiven
 - Erarbeiten von best-practice und how tos zur Archivierung von Projekt Daten
 
-** Projektziele**
+**Projektziele**
+- Definition des Services des Projektarchives
 - Aufbau des Projektarchives
 - Pilotsystem zur Verfügung stellen
-- Definition des Services des Projektarchives
+
 
 Nicht Ziele:
 ----------------
@@ -60,16 +53,14 @@ Nicht Ziele:
 **technische Nichtziele:**
 
 - Daten veröffentlichen
-
 - Daten bearbeiten (spezielle Editoren)
-
 - Daten visualisieren (spezielle Viewer einbauen u.ä.)
-
 - Kommunikationsplattform
-
 - Daten Validierung/ Qualitätssicherung
-
 - Daten durchsuchbar machen
+- Projektmanagement
+
+**Service Nichtziele**
 
 
 **Projekt Nichtziele:**
