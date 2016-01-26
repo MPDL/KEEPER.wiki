@@ -1,7 +1,7 @@
 Meilensteine:
 ---------------
 
-1: Projekt Infrastruktur definieren und Aufbauen <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
+1. Projekt Infrastruktur definieren und Aufbauen <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
 
 2.	Namen finden <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
 
