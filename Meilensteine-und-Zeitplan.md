@@ -3,15 +3,24 @@ Meilensteine:
 
 1: Projekt Infrastruktur definieren und Aufbauen <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
 
-2: Servicespezifikation + Name
+2.	Namen finden <img src="http://colab.mpdl.mpg.de/mw010/images/5/5a/Checkmark.png" alt="check" height="30" width="30">
 
-3: Festlegung der Service Technik
+3.	Zeitplanung und Ressourcenplanung festlegen
 
-4: Technische Infrastruktur wird aufgebaut/ Layout wird erstellt
+4.	Servicespezifikation finalisieren
 
-5: Service Infrastruktur wird aufgebaut (wo ist der Service verankert, wer übernimmt den support, MPDL branding herausarbeiten)
+5.	Festlegung der Service Technik
 
-6: Verbreitungswege des neuen Services definieren
+6.	MPDL Trusted Data Definition
+
+7.	Technische Infrastruktur wird aufgebaut. Layout/Logo wird erstellt
+
+8.	Erster Austausch mit interessierten (Forschungskoordinatoren)
+
+9.	Service Infrastruktur wird aufgebaut (wo ist der Service verankert, wer übernimmt den Support, MPDL Branding herausarbeiten)
+
+10.	Verbreitungswege des neuen Services definieren, Marketingstrategien finden
+
 
 
 
